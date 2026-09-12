@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "notes": "Passwordless trusted vault startup, persistent friend sharing, and automatic updates.",
+  "pub_date": "2026-09-12T19:10:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUmhuYk1Yd2tDR0lnTnh0SFh3VGtwY0toYkFuYnRaSnlxc25HSFdTVDdleEZRcXZFQVZ6WmJBWmhMNkVHVEF2Mk5pYkh3Z21DS2xMMysyS3ZOcFJKU2dxb0J3YVNmNkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5MjQwMjAzCWZpbGU6VmFsb3JhbnQgQWNjb3VudCBWYXVsdF8wLjMuMF94NjQtc2V0dXAuZXhlCm9oWWZUeUFPcWZiRkJZZjBmSTNBblRHeEtQMXFZNkpDT0ZLTGlpZGhWaHV6ZlVLV2YxTlZZd2R0dTVwV04xMm1VQ1NMbnVjdTRidnhmNTZGZ3NkREF3PT0K",
+      "url": "https://raw.githubusercontent.com/xedronn/install.exe/main/Valorant%20Account%20Vault_0.3.0_x64-setup.exe"
+    }
+  }
+}
